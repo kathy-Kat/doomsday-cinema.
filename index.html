@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d0c">
+  <meta name="description" content="Find a Johannesburg cinema and plan your Avengers: Doomsday opening-week movie night.">
+  <title>DOOMSDAY — The Cinema Event</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Doomsday home"><span class="brand-mark">D</span><span>SCREEN<span class="brand-muted">/</span>TIME</span></a>
+    <nav><a href="#showtimes">Find a screening</a><a href="#cinemas">Cinemas</a></nav>
+    <a class="header-cta" href="#showtimes">Plan your night <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> THE BIG SCREEN EVENT · JOHANNESBURG</div>
+        <p class="marvel-label">MARVEL STUDIOS PRESENTS</p>
+        <h1>AVENGERS<span class="title-line">DOOMSDAY<span class="title-period">.</span></span></h1>
+        <p class="hero-description">The fate of everything is on the line. Choose your cinema, pick your date, and get ready for the next chapter.</p>
+        <div class="hero-meta"><span>18 DECEMBER 2026</span><i></i><span>SCI-FI · ACTION</span><i></i><span>JOHANNESBURG, ZA</span></div>
+        <a class="primary-button" href="#showtimes">Find your screening <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstract cinematic artwork">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="art-core"><div class="core-cross"></div><div class="core-word">D<span>·</span></div><div class="core-caption">THE MULTIVERSE<br>ENDS HERE</div></div>
+        <div class="art-coordinate">LAT 00° · LONG 00°<br>EARTH-616 / 2026</div>
+        <div class="art-index">NO. 06 <span>—</span> THE NEXT CHAPTER</div>
+      </div>
+      <div class="hero-bottom"><span>ONE NIGHT. ONE SCREEN. EVERYTHING.</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="booking-section" id="showtimes">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / MAKE IT A MOVIE NIGHT</p><h2>Find your <em>screening.</em></h2></div>
+        <p class="section-intro">Choose a date and cinema around Johannesburg. We'll take you to the cinema's booking page to confirm live sessions and seats.</p>
+      </div>
+      <div class="booking-panel">
+        <div class="panel-top"><span>YOUR MOVIE PLAN</span><span class="panel-status"><b></b> RELEASE WEEK</span></div>
+        <div class="field-grid">
+          <div class="field-group">
+            <label for="dateSelect">SELECT A DATE</label>
+            <div class="select-wrap"><span class="field-icon">▦</span><select id="dateSelect" aria-label="Select screening date"></select></div>
+          </div>
+          <div class="field-group">
+            <label for="cinemaSelect">CHOOSE YOUR CINEMA</label>
+            <div class="select-wrap"><span class="field-icon">⌖</span><select id="cinemaSelect" aria-label="Select cinema"></select></div>
+          </div>
+        </div>
+        <div class="selected-cinema" id="cinemaDetails" aria-live="polite"></div>
+        <div class="panel-divider"></div>
+        <div class="session-heading"><div><label>SCREENING AVAILABILITY</label><h3 id="sessionTitle">Friday, 18 December</h3></div><span class="availability-tag">CHECK LIVE SESSIONS</span></div>
+        <div class="session-placeholder">
+          <div class="placeholder-icon">◷</div>
+          <div><strong>Ready when the cinema is.</strong><p>Session times, formats and seat availability can change. Check the cinema's live booking page for confirmed screenings.</p></div>
+        </div>
+        <div class="booking-actions"><div class="selection-note"><span class="note-dot"></span><span id="selectionNote">Your selected date and cinema will be included in your booking hand-off.</span></div><a class="primary-button booking-button" id="bookButton" href="https://www.sterkinekor.com/" target="_blank" rel="noopener">Continue to booking <span>↗</span></a></div>
+      </div>
+      <p class="disclaimer">This is an independent movie-night planner, not a ticket seller. Ticket prices, showtimes, formats and availability are confirmed by the cinema on its own website.</p>
+    </section>
+
+    <section class="cinema-section" id="cinemas">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / AROUND THE CITY</p><h2>Choose your <em>cinema.</em></h2></div>
+        <p class="section-intro">A shortlist of Johannesburg-area cinema destinations. Select one to add it to your movie plan.</p>
+      </div>
+      <div class="cinema-grid" id="cinemaGrid"></div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-kicker">THE COUNTDOWN IS ON</div>
+      <h2>See you at<br><em>the movies.</em></h2>
+      <a href="#showtimes" class="text-link">PLAN YOUR DOOMSDAY NIGHT <span>↗</span></a>
+      <div class="closing-stamp">JOHANNESBURG<br>18—24 DEC 2026</div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">D</span><span>SCREEN<span class="brand-muted">/</span>TIME</span></a><span>AN UNOFFICIAL CINEMA PLANNER · SOUTH AFRICA</span><span class="copyright">© <span id="copyright-year">2026</span> CATHERINE MAPONYA · ALL RIGHTS RESERVED</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
