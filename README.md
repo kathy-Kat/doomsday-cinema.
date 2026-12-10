@@ -2,6 +2,10 @@
 
 A responsive static website for planning an Avengers: Doomsday cinema visit in Johannesburg.
 
+### Preview
+<img width="1803" height="906" alt="image" src="https://github.com/user-attachments/assets/651c6cf8-4380-45b6-b98d-3f06f1a8e969" />
+<br>
+
 ## Files
 - `index.html` — page structure
 - `styles.css` — layout, colours, responsive styling
